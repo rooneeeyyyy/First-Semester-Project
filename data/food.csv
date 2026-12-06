@@ -91,3 +91,76 @@ food_id,name,category,price,vendor_id
 90,Hazelnut Frappe,Frappe,650,6
 91,Mocha Frappe,Frappe,650,6
 92,Lotus Frappe,Frappe,650,6
+93,Chicken Tikka Leg,Grill,350,2
+94,Tikka Seekh Boti (plate),Grill,430,2
+95,Malai Boti Roll,Rolls,190,2
+96,Chicken Mayo Roll,Rolls,180,2
+97,Chicken Chatni Roll,Rolls,170,2
+98,Chicken Mayo Kabab Roll,Rolls,180,2
+99,Chicken Shawarma,Shawarma,180,2
+100,Zinger Roll,Rolls,280,2
+101,Zinger Shawarma,Shawarma,250,2
+102,Chicken Mayo Sandwich,Sandwich,140,2
+103,Special Tikka,Grill,70,2
+104,Shami Burger,Burgers,100,2
+105,Egg Shami Burger,Burgers,150,2
+106,Chicken Patty Burger + Fries,Burgers,200,2
+107,Chicken Chapli Burger + Fries,Burgers,220,2
+108,Zinger Burger + Fries,Burgers,300,2
+109,French Fries,Fries,100,2
+110,Chicken Biryani,Rice,250,2
+111,Chana Plao,Rice,180,2
+112,BBQ Roll,Rolls,170,2
+113,Chicken Mayo Garlic Roll,Rolls,200,2
+114,Vegetable Roll,Rolls,150,2
+115,Fresh Lemonade,Drinks,50,4
+116,Fresh Lemonade + 7 Up,Drinks,80,4
+117,Fresh Lemonade + Lychee,Drinks,80,4
+118,Cold Coffee,Coffee,200,4
+119,Hot Coffee,Coffee,150,4
+120,Apple Juice,Juice,150,4
+121,Banana Milkshake,Milkshake,130,4
+122,Banana + Dates Milkshake,Milkshake,170,4
+123,Dates Milkshake,Milkshake,170,4
+124,Pomegranate Juice,Juice,300,4
+125,Day Dream Milkshake,Milkshake,180,4
+126,Oreo Milkshake,Milkshake,180,4
+127,Doodh Soda,Drinks,150,4
+128,Peach Drink,Drinks,80,4
+129,Lychee Drink,Drinks,80,4
+130,Apple Drink,Drinks,80,4
+131,Rooh Afza Plain,Drinks,80,4
+132,Rooh Afza Milk,Drinks,150,4
+133,Fruit Chaat,Dessert,200,4
+134,Creamy Fruit Chaat,Dessert,250,4
+135,Chicken Biryani,Rice,250,4
+136,Plain Biryani,Rice,200,4
+137,Chicken Pulao,Rice,250,4
+138,Plain Pulao,Rice,200,4
+139,Chicken Shawarma,Shawarma,200,4
+140,Chicken Macaroni Shawarma,Shawarma,220,4
+141,Chicken Mayo Garlic Shawarma,Shawarma,230,4
+142,Chicken Cheese Shawarma,Shawarma,250,4
+143,Vegetable Shawarma,Shawarma,180,4
+144,Combo Shawarma,Shawarma,400,4
+145,Zinger Shawarma,Shawarma,280,4
+146,Zinger Cheese Shawarma,Shawarma,330,4
+147,Zinger Burger,Burgers,350,4
+148,Zinger Cheese Burger,Burgers,400,4
+149,Chicken Burger,Burgers,250,4
+150,Chicken Cheese Burger,Burgers,300,4
+151,Club Sandwich,Sandwich,350,4
+152,BBQ Club Sandwich,Sandwich,370,4
+153,Zinger Club Sandwich,Sandwich,400,4
+154,BBQ Roll,Rolls,200,4
+155,Chicken Mayo Roll,Rolls,210,4
+156,Chicken Mayo Garlic Roll,Rolls,230,4
+157,Vegetable Roll,Rolls,180,4
+158,Zinger Roll,Rolls,280,4
+159,Plain Fries Small,Fries,50,4
+160,Plain Fries Large,Fries,100,4
+161,Masala Fries Small,Fries,50,4
+162,Masala Fries Large,Fries,100,4
+163,Loaded Fries,Fries,200,4
+164,Pizza Fries,Fries,250,4
+165,Special Fries,Fries,350,4
