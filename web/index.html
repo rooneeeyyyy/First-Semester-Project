@@ -1,69 +1,63 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#10251f" />
-    <title>FAST Navigator</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body data-page="home">
-    <header class="bar">
-      <a class="brand" href="index.html">FAST Navigator</a>
-      <nav aria-label="Main navigation">
-        <a href="index.html">Home</a><a href="#cafes">Cafes</a
-        ><a href="navigator.html">Navigator</a>
-      </nav>
-    </header>
-    <section class="hero">
-      <video
-        class="hero-video"
-        autoplay
-        muted
-        loop
-        playsinline
-        poster="images/campus-main.jpg"
-        aria-hidden="true"
-      >
-        <source src="videos/campus-tour.mp4" type="video/mp4" />
-      </video>
-      <div class="shade">
-        <span class="eyebrow">YOUR CAMPUS, MADE EASIER</span>
-        <h1>Find your way and your lunch on campus</h1>
-        <p>Routes, cafe menus and prices for FAST-NUCES Karachi.</p>
-        <div class="hero-actions">
-          <a class="btn" href="navigator.html">Find a route</a
-          ><a class="btn alt" href="#cafes">Browse cafes</a>
-        </div>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#10251f" />
+  <title>FAST Navigator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-page="home">
+  <header class="bar">
+    <a class="brand" href="index.html">FAST Navigator</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="#cafes">Cafes</a><a href="navigator.html">Navigator</a><a
+        href="assistant.html">Assistant</a><a href="favorites.html">Favorites</a>
+    </nav>
+  </header>
+  <section class="hero">
+    <video class="hero-video" autoplay muted loop playsinline poster="images/campus-main.jpg" aria-hidden="true">
+      <source src="videos/campus-tour.mp4" type="video/mp4" />
+    </video>
+    <div class="shade">
+      <span class="eyebrow">YOUR CAMPUS, MADE EASIER</span>
+      <h1>Find your way and your lunch on campus</h1>
+      <p>Routes, cafe menus and prices for FAST-NUCES Karachi.</p>
+      <div class="hero-actions">
+        <a class="btn" href="navigator.html">Find a route</a><a class="btn alt" href="#cafes">Browse cafes</a>
       </div>
-      <div class="hero-tag">FAST-NUCES · KARACHI</div>
+    </div>
+    <div class="hero-tag">FAST-NUCES · KARACHI</div>
+  </section>
+  <main>
+    <section class="intro">
+      <div>
+        <span class="eyebrow dark-eyebrow">EXPLORE THE CAMPUS</span>
+        <h2>Around campus</h2>
+      </div>
+      <p>
+        Take a look around the spaces and places listed in the campus guide.
+      </p>
     </section>
-    <main>
-      <section class="intro">
-        <div>
-          <span class="eyebrow dark-eyebrow">EXPLORE THE CAMPUS</span>
-          <h2>Around campus</h2>
-        </div>
-        <p>
-          Take a look around the spaces and places listed in the campus guide.
-        </p>
-      </section>
-      <div class="gallery" id="gal"></div>
-      <section class="intro cafe-intro" id="cafes">
-        <div>
-          <span class="eyebrow dark-eyebrow">FOOD & REFRESHMENTS</span>
-          <h2>Cafes and food places</h2>
-        </div>
-        <p>
-          Explore available menus, check prices and find a route to a cafeteria.
-        </p>
-      </section>
-      <div class="cards" id="cards"></div>
-    </main>
-    <footer>
-      <span>FAST Navigator</span
-      ><span>Campus routes · Cafeteria menus · Prices</span>
-    </footer>
-    <script src="app.js"></script>
-  </body>
+    <div class="gallery" id="gal"></div>
+    <section class="intro cafe-intro" id="cafes">
+      <div>
+        <span class="eyebrow dark-eyebrow">FOOD & REFRESHMENTS</span>
+        <h2>Cafes and food places</h2>
+      </div>
+      <p>
+        Explore available menus, check prices and find a route to a cafeteria.
+      </p>
+    </section>
+    <div class="cards" id="cards"></div>
+  </main>
+  <footer>
+    <span>FAST Navigator</span><span>Campus routes · Cafeteria menus · Prices</span>
+  </footer>
+  <script src="app.js"></script>
+  <script src="extra.js"></script>
+</body>
+
 </html>

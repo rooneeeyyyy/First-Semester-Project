@@ -1,30 +1,33 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Campus navigator</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body data-page="nav">
-    <header class="bar">
-      <a class="brand" href="index.html">FAST Navigator</a>
-      <nav aria-label="Main navigation">
-        <a href="index.html">Home</a><a href="index.html#cafes">Cafes</a
-        ><a href="navigator.html">Navigator</a>
-      </nav>
-    </header>
-    <main>
-      <h1>Campus navigator</h1>
-      <p class="mut">Pick where you are and where you want to go.</p>
-      <div class="row">
-        <select id="a" aria-label="Starting point"></select
-        ><button class="btn alt dark" id="swap" title="Swap places">⇄</button
-        ><select id="b" aria-label="Destination"></select
-        ><button class="btn" id="go">Show route</button>
-      </div>
-      <div id="res"></div>
-    </main>
-    <script src="app.js"></script>
-  </body>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Campus navigator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-page="nav">
+  <header class="bar">
+    <a class="brand" href="index.html">FAST Navigator</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="index.html#cafes">Cafes</a><a href="navigator.html">Navigator</a><a
+        href="assistant.html">Assistant</a><a href="favorites.html">Favorites</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Campus navigator</h1>
+    <p class="mut">Pick where you are and where you want to go.</p>
+    <div class="row">
+      <select id="a" aria-label="Starting point"></select><button class="btn alt dark" id="swap"
+        title="Swap places">⇄</button><select id="b" aria-label="Destination"></select><button class="btn" id="go">Show
+        route</button>
+    </div>
+    <div id="res"></div>
+  </main>
+  <script src="app.js"></script>
+  <script src="extra.js"></script>
+</body>
+
 </html>
